@@ -1,6 +1,53 @@
 {
   "batches": [
     {
+      "batchId": "csg-mx7bix1u-szc9",
+      "at": "2026-12-03T08:54:08.850Z",
+      "count": 10,
+      "changes": [
+        {
+          "path": "/service-areas/penrith",
+          "newRecordId": "SCHEMA-EVERLIT-034"
+        },
+        {
+          "path": "/service-areas/ryde",
+          "newRecordId": "SCHEMA-EVERLIT-035"
+        },
+        {
+          "path": "/service-areas/parramatta",
+          "newRecordId": "SCHEMA-EVERLIT-036"
+        },
+        {
+          "path": "/service-areas/blacktown",
+          "newRecordId": "SCHEMA-EVERLIT-037"
+        },
+        {
+          "path": "/service-areas/liverpool-and-fairfield",
+          "newRecordId": "SCHEMA-EVERLIT-038"
+        },
+        {
+          "path": "/service-areas/canterbury-bankstown",
+          "newRecordId": "SCHEMA-EVERLIT-039"
+        },
+        {
+          "path": "/service-areas/campbelltown-and-macarthur",
+          "newRecordId": "SCHEMA-EVERLIT-040"
+        },
+        {
+          "path": "/service-areas/sydney-cbd",
+          "newRecordId": "SCHEMA-EVERLIT-041"
+        },
+        {
+          "path": "/service-areas/st-george",
+          "newRecordId": "SCHEMA-EVERLIT-042"
+        },
+        {
+          "path": "/service-areas/northern-beaches",
+          "newRecordId": "SCHEMA-EVERLIT-043"
+        }
+      ]
+    },
+    {
       "batchId": "csg-mwzkkxho-ngif",
       "at": "2026-11-27T22:45:29.868Z",
       "count": 1,
