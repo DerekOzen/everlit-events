@@ -772,5 +772,22 @@
     "createdAt": "2026-12-03T12:31:32.839Z",
     "createdBy": "mia",
     "isHome": false
+  },
+  {
+    "id": "pg-49",
+    "path": "/guides/kmart-light-up-numbers-vs-hire-copy",
+    "type": "page",
+    "title": "Kmart Light-Up Numbers vs Hiring 1.2m Numbers (Copy)",
+    "seoTitle": "Kmart Light-Up Numbers vs Hiring 1.2m Numbers",
+    "seoDescription": "Kmart light up numbers are about 22 cm tall, battery powered and $6.99 each. See how they compare with hiring 1.2m numbers for a birthday, on size and cost.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-12-03T12:33:09.345Z",
+    "updatedBy": "mia",
+    "createdAt": "2026-12-03T12:33:09.345Z",
+    "createdBy": "mia",
+    "isHome": false
   }
 ]
