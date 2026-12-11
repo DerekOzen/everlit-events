@@ -84,7 +84,9 @@
     "createdAt": "2026-11-20T00:16:20.915Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T12:45:53.878Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/light-up-letters-a-z-hire-sydney.webp",
+    "featuredImageAlt": "1.2m light-up letters from the A to Z range"
   },
   {
     "id": "pg-6",
@@ -100,7 +102,9 @@
     "createdAt": "2026-11-20T00:16:20.915Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T12:04:45.944Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/light-up-letters-a-z-hire-sydney.webp",
+    "featuredImageAlt": "White 1.2m light-up letters A, M and Z"
   },
   {
     "id": "pg-7",
@@ -116,7 +120,9 @@
     "createdAt": "2026-11-20T00:16:20.915Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T12:06:02.904Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/hero-everlit-events-light-up-letters-sydney.jpg",
+    "featuredImageAlt": "EVERLIT EVENTS spelled in 1.2m light-up letters"
   },
   {
     "id": "pg-8",
@@ -150,7 +156,9 @@
     "createdAt": "2026-11-20T00:16:20.915Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T12:07:32.009Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/light-up-letters-a-z-hire-sydney.webp",
+    "featuredImageAlt": "White 1.2m light-up letters A, M and Z"
   },
   {
     "id": "pg-10",
@@ -202,7 +210,9 @@
     "createdAt": "2026-11-20T00:16:20.915Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T11:51:15.272Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/light-up-21-numbers-birthday-sydney.webp",
+    "featuredImageAlt": "Light-up 21 numbers with balloons and a cake table"
   },
   {
     "id": "pg-13",
@@ -254,7 +264,9 @@
     "createdAt": "2026-11-20T00:16:20.915Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T11:57:06.150Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/package-mr-and-mrs-light-up-letters.webp",
+    "featuredImageAlt": "MR and MRS in light-up letters beside a bridal table"
   },
   {
     "id": "pg-16",
@@ -270,7 +282,9 @@
     "createdAt": "2026-11-20T00:16:20.915Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T09:04:36.102Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/love-light-up-letters-special-offer.webp",
+    "featuredImageAlt": "LOVE in light-up letters beside a bridal table"
   },
   {
     "id": "pg-17",
@@ -446,7 +460,9 @@
     "createdAt": "2026-11-20T00:16:20.915Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T11:57:58.837Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/love-light-up-letters-wedding-sydney.webp",
+    "featuredImageAlt": "LOVE in light-up letters in a draped reception room"
   },
   {
     "id": "pg-27",
@@ -480,7 +496,9 @@
     "updatedBy": "mia",
     "createdAt": "2026-11-20T01:12:00.415Z",
     "createdBy": "mia",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/hero-everlit-events-light-up-letters-sydney.jpg",
+    "featuredImageAlt": "EVERLIT EVENTS spelled in 1.2m light-up letters with florals and candles"
   },
   {
     "id": "pg-29",
@@ -513,7 +531,9 @@
     "updatedAt": "2026-12-03T11:59:25.486Z",
     "updatedBy": "mia",
     "createdAt": "2026-11-25T10:12:50.324Z",
-    "createdBy": "mia"
+    "createdBy": "mia",
+    "featuredImage": "/uploads/light-up-40-numbers-with-balloons.webp",
+    "featuredImageAlt": "Light-up 40 numbers on a deck beside the host's balloon garland"
   },
   {
     "id": "pg-31",
@@ -529,7 +549,9 @@
     "updatedAt": "2026-11-25T10:48:01.199Z",
     "updatedBy": "mia",
     "createdAt": "2026-11-25T10:47:49.366Z",
-    "createdBy": "mia"
+    "createdBy": "mia",
+    "featuredImage": "/uploads/light-up-40-numbers-with-balloons.webp",
+    "featuredImageAlt": "Light-up 40 numbers on a deck beside the host's balloon garland"
   },
   {
     "id": "pg-32",
@@ -545,7 +567,9 @@
     "updatedAt": "2026-11-25T10:48:38.276Z",
     "updatedBy": "mia",
     "createdAt": "2026-11-25T10:48:26.531Z",
-    "createdBy": "mia"
+    "createdBy": "mia",
+    "featuredImage": "/uploads/occasion-christmas-nye-light-up-letters.webp",
+    "featuredImageAlt": "Light-up 50 numbers beside a long dinner table under a clear marquee"
   },
   {
     "id": "pg-33",
@@ -561,7 +585,9 @@
     "updatedAt": "2026-12-03T12:03:21.561Z",
     "updatedBy": "mia",
     "createdAt": "2026-11-25T10:48:54.455Z",
-    "createdBy": "mia"
+    "createdBy": "mia",
+    "featuredImage": "/uploads/light-up-numbers-0-9-hire-sydney.webp",
+    "featuredImageAlt": "White 1.2m light-up numbers 1, 5 and 8 in a function room"
   },
   {
     "id": "pg-34",
@@ -577,7 +603,9 @@
     "updatedAt": "2026-12-03T12:00:29.716Z",
     "updatedBy": "mia",
     "createdAt": "2026-11-25T10:49:21.761Z",
-    "createdBy": "mia"
+    "createdBy": "mia",
+    "featuredImage": "/uploads/occasion-corporate-light-up-letters.webp",
+    "featuredImageAlt": "Light-up 2026 numbers in front of a stage in a function room"
   },
   {
     "id": "pg-35",
@@ -593,7 +621,9 @@
     "createdAt": "2026-11-27T22:35:13.909Z",
     "createdBy": "mia",
     "updatedAt": "2026-11-27T22:50:27.169Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/light-up-40-numbers-with-balloons.webp",
+    "featuredImageAlt": "Light-up 40 numbers with gold, silver and black balloons on a deck by the water"
   },
   {
     "id": "pg-36",
@@ -609,7 +639,9 @@
     "createdAt": "2026-11-27T22:35:13.909Z",
     "createdBy": "mia",
     "updatedAt": "2026-11-27T22:37:47.897Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/love-light-up-letters-wedding-sydney.webp",
+    "featuredImageAlt": "LOVE in light-up letters in a draped reception room"
   },
   {
     "id": "pg-37",
@@ -625,7 +657,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:40:22.643Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/light-up-21-numbers-birthday-sydney.webp",
+    "featuredImageAlt": "Light-up 21 numbers with pink balloons, shown in a venue"
   },
   {
     "id": "pg-38",
@@ -641,7 +675,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:41:54.692Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/light-up-numbers-0-9-hire-sydney.webp",
+    "featuredImageAlt": "Light-up numbers 1, 5 and 8, shown in a venue"
   },
   {
     "id": "pg-39",
@@ -657,7 +693,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:43:12.884Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/occasion-wedding-light-up-letters.webp",
+    "featuredImageAlt": "Light-up LOVE letters in front of a draped bridal table, shown in a venue"
   },
   {
     "id": "pg-40",
@@ -673,7 +711,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:45:08.449Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/occasion-birthday-light-up-numbers.webp",
+    "featuredImageAlt": "Light-up 40, ampersand and heart under festoon lights, shown in a garden"
   },
   {
     "id": "pg-41",
@@ -689,7 +729,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:46:22.653Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/gallery-garden-party-light-up-letters.webp",
+    "featuredImageAlt": "Light-up 50 numbers beside a garden marquee, shown at an outdoor party"
   },
   {
     "id": "pg-42",
@@ -705,7 +747,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:47:49.509Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/gallery-wedding-reception-light-up-letters-wide.webp",
+    "featuredImageAlt": "Light-up LOVE letters in front of a long draped table, shown in a venue"
   },
   {
     "id": "pg-43",
@@ -721,7 +765,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:49:05.952Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/occasion-baby-shower-light-up-letters.webp",
+    "featuredImageAlt": "Light-up BABY letters with a balloon garland, shown in a venue"
   },
   {
     "id": "pg-44",
@@ -737,7 +783,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:50:27.018Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/gallery-corporate-event-light-up-letters.webp",
+    "featuredImageAlt": "Light-up 2026 numbers beside banquet tables, shown in a venue"
   },
   {
     "id": "pg-45",
@@ -753,7 +801,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:52:00.503Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/love-light-up-letters-wedding-sydney.webp",
+    "featuredImageAlt": "Light-up LOVE letters with flowers and candles, shown in a venue"
   },
   {
     "id": "pg-46",
@@ -769,7 +819,9 @@
     "createdAt": "2026-12-03T08:48:51.618Z",
     "createdBy": "mia",
     "updatedAt": "2026-12-03T10:53:15.224Z",
-    "updatedBy": "mia"
+    "updatedBy": "mia",
+    "featuredImage": "/uploads/light-up-40-numbers-with-balloons.webp",
+    "featuredImageAlt": "Light-up 40 numbers with gold, silver and black balloons on a deck"
   },
   {
     "id": "pg-47",
@@ -805,7 +857,9 @@
     "updatedBy": "mia",
     "createdAt": "2026-12-03T12:31:32.839Z",
     "createdBy": "mia",
-    "isHome": false
+    "isHome": false,
+    "featuredImage": "/uploads/light-up-40-numbers-with-balloons.webp",
+    "featuredImageAlt": "Light-up 40 numbers on a deck beside the host's balloon garland"
   },
   {
     "id": "pg-49",
@@ -822,6 +876,8 @@
     "updatedBy": "mia",
     "createdAt": "2026-12-03T12:33:09.345Z",
     "createdBy": "mia",
-    "isHome": false
+    "isHome": false,
+    "featuredImage": "/uploads/occasion-corporate-light-up-letters.webp",
+    "featuredImageAlt": "Light-up 2026 numbers in front of a stage in a function room"
   }
 ]
