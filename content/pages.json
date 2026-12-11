@@ -756,11 +756,13 @@
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
     "status": "published",
-    "updatedAt": "2026-12-03T12:37:32.660Z",
-    "updatedBy": "mia",
+    "updatedAt": "2026-12-11T04:08:51.678Z",
+    "updatedBy": "alper",
     "createdAt": "2026-12-03T12:29:08.219Z",
     "createdBy": "mia",
-    "isHome": false
+    "isHome": false,
+    "featuredImage": "/uploads/love-light-up-letters-wedding-sydney.webp",
+    "featuredImageAlt": "Light-up LOVE letters with flowers and candles, shown in a venue"
   },
   {
     "id": "pg-48",
